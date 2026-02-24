@@ -231,8 +231,7 @@ jupyter notebook covid19_ghana_analysis.ipynb
 
 <div align="center">
 
-*Data source:  https://github.com/sammyhawkrad/ghana-covid-19-dataset | Analysis period: March 12 – November 27, 2020*
-
-*Built as part of a data analytics portfolio project*
+*Data source:https://github.com/sammyhawkrad/ghana-covid-19-dataset | Analysis period: March 12 – November 27, 2020*
+ 
 
 </div>
